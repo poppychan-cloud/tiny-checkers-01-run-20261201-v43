@@ -1,0 +1,7 @@
+# tiny-checkers-01-run-20261201-v43
+
+[![tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/poppychan-cloud/tiny-checkers-01-run-20261201-v43/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/poppychan-cloud/tiny-checkers-01-run-20261201-v43/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
+Entry for the make.fun tiny-checkers bounty: a checkers engine in a single `main.py`.
